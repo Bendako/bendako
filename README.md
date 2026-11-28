@@ -1,4 +1,4 @@
-## Hi, I'm Ben Dako 👋
+## Hi, I'm bd 👋
 Full-Stack Developer | Passionate about Crafting Clean and Efficient Code
 
 🛠️ Skills and Technologies
