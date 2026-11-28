@@ -1,5 +1,5 @@
-## Hi, I'm bd 👋
-Full-Stack Developer | Passionate about Crafting Clean and Efficient Code
+## BTDLabs
+Full-stack product studio. We build and operate digital products and selected end-to-end systems.
 
 🛠️ Skills and Technologies
 Languages: HTML, CSS, JavaScript, TypeScript
